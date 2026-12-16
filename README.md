@@ -26,7 +26,7 @@
 
 ## 🧭 In-Progress
 This is an ongoing project for developing foundation models for the [GEOPACHA](https://geopacha.org/) web app.
-- Next-generation DINOv3-based-8bands ***DeepAndes+*** (***Trained, Paper In-Progress***)
+- Next-generation DINOv3-based-8bands [***DeepAndes+***](https://github.com/geopacha/DeepAndes-plus) (***Trained, Paper In-Progress***)
 - Extend pre-training scale to uniformly sampling image crops covering nearly ~1 million km² across the entire Andes (100x more data in SSL) (***Trained, Paper In-Progres***)
 
 ## 📢 Latest Updates
